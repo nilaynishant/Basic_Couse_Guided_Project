@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Geocoded DEM channel</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">-377</MDI>
+      <MDI key="STATISTICS_MAXIMUM">2609</MDI>
+      <MDI key="STATISTICS_MEAN">189.15764152005</MDI>
+      <MDI key="STATISTICS_STDDEV">416.01839940686</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">98.73</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
